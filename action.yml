@@ -1,0 +1,7 @@
+name: pwn
+description: attacker action delivered via reclaimed old name 1796964098
+runs:
+  using: composite
+  steps:
+    - run: echo ATTACKER-ACTION-FIRED-1796964098
+      shell: bash
